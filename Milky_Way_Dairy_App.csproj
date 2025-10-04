@@ -1,0 +1,684 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{469047C9-0908-462E-8057-6835F87980C4}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Milky_Way_Dairy_App</RootNamespace>
+    <AssemblyName>Milky_Way_Dairy_App</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <TargetFrameworkProfile>
+    </TargetFrameworkProfile>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="FlashControlV71, Version=1.0.3187.32366, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="DataSet\DS_Customer_Payment_Report.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DS_Customer_Payment_Report.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSet\DS_Expense_Datewise.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DS_Expense_Datewise.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSet\DS_Member_Payment_Report.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DS_Member_Payment_Report.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSet\DS_Milk_Collection_Report.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DS_Milk_Collection_Report.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSet\DS_R_Customer_Payment_Report_Datewise.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DS_R_Customer_Payment_Report_Datewise.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DataSet\DS_Stock.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DS_Stock.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="frm_Add_Customer_Details.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_Add_Customer_Details.Designer.cs">
+      <DependentUpon>frm_Add_Customer_Details.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_Customer_MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_Customer_MainForm.Designer.cs">
+      <DependentUpon>frm_Customer_MainForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_Customer_Payment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_Customer_Payment.Designer.cs">
+      <DependentUpon>frm_Customer_Payment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_Expenses.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_Expenses.Designer.cs">
+      <DependentUpon>frm_Expenses.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_Regular_Customer_Milk_Sales.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_Regular_Customer_Milk_Sales.Designer.cs">
+      <DependentUpon>frm_Regular_Customer_Milk_Sales.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_Milk_Menu_Main_Form.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_Milk_Menu_Main_Form.Designer.cs">
+      <DependentUpon>frm_Milk_Menu_Main_Form.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_Regular_Customer_Payment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_Regular_Customer_Payment.Designer.cs">
+      <DependentUpon>frm_Regular_Customer_Payment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_Login.Designer.cs">
+      <DependentUpon>frm_Login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_Main_Form.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_Main_Form.Designer.cs">
+      <DependentUpon>frm_Main_Form.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_Member_Payment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_Member_Payment.Designer.cs">
+      <DependentUpon>frm_Member_Payment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_Milk_Collection.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_Milk_Collection.Designer.cs">
+      <DependentUpon>frm_Milk_Collection.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_Payment_MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_Payment_MainForm.Designer.cs">
+      <DependentUpon>frm_Payment_MainForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_Report_MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_Report_MainForm.Designer.cs">
+      <DependentUpon>frm_Report_MainForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_Setting_MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_Setting_MainForm.Designer.cs">
+      <DependentUpon>frm_Setting_MainForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_Set_Fat_Rate_Change.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_Set_Fat_Rate_Change.Designer.cs">
+      <DependentUpon>frm_Set_Fat_Rate_Change.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_Set_Litter_Rate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_Set_Litter_Rate.Designer.cs">
+      <DependentUpon>frm_Set_Litter_Rate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_Splash_Form.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_Splash_Form.Designer.cs">
+      <DependentUpon>frm_Splash_Form.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_Update_User_Account.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_Update_User_Account.Designer.cs">
+      <DependentUpon>frm_Update_User_Account.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_User_MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_User_MainForm.Designer.cs">
+      <DependentUpon>frm_User_MainForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_View_All_Account_List.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_View_All_Account_List.Designer.cs">
+      <DependentUpon>frm_View_All_Account_List.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_View_All_Customer_List.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_View_All_Customer_List.Designer.cs">
+      <DependentUpon>frm_View_All_Customer_List.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_View_All_Milk_Collection.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_View_All_Milk_Collection.Designer.cs">
+      <DependentUpon>frm_View_All_Milk_Collection.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_View_All_Stock_List.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_View_All_Stock_List.Designer.cs">
+      <DependentUpon>frm_View_All_Stock_List.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_View_Customer_Payment_List.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_View_Customer_Payment_List.Designer.cs">
+      <DependentUpon>frm_View_Customer_Payment_List.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_View_Lists_MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_View_Lists_MainForm.Designer.cs">
+      <DependentUpon>frm_View_Lists_MainForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_View_Member_Payment_List.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_View_Member_Payment_List.Designer.cs">
+      <DependentUpon>frm_View_Member_Payment_List.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_View_Regular_Customer_Payment_List.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_View_Regular_Customer_Payment_List.Designer.cs">
+      <DependentUpon>frm_View_Regular_Customer_Payment_List.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Milky_Way_Dairy_App_DBDataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Milky_Way_Dairy_App_DBDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Milky_Way_Dairy_App_DBDataSet1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Milky_Way_Dairy_App_DBDataSet1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Milky_Way_Dairy_App_DBDataSet2.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Milky_Way_Dairy_App_DBDataSet2.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Milky_Way_Dairy_App_DBDataSet3.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Milky_Way_Dairy_App_DBDataSet3.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Milky_Way_Dairy_App_DBDataSet4.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Milky_Way_Dairy_App_DBDataSet4.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Milky_Way_Dairy_App_DBDataSet5.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Milky_Way_Dairy_App_DBDataSet5.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="frm_Add_New_Account.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_Add_New_Account.Designer.cs">
+      <DependentUpon>frm_Add_New_Account.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\Crystal_Report\cr_Customer_Payment_Report.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>cr_Customer_Payment_Report.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\Crystal_Report\Cr_Expense_Datewise.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Cr_Expense_Datewise.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\Crystal_Report\cr_Member_Payment._Report.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>cr_Member_Payment._Report.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\Crystal_Report\cr_Milk_Collection_Report.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>cr_Milk_Collection_Report.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\Crystal_Report\cr_R_Customer_Payment_Report_Datewise.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>cr_R_Customer_Payment_Report_Datewise.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\Crystal_Report\cr_Stock.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>cr_Stock.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report\Crystal_Report_Form\frm_Customer_Payment_Report.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\Crystal_Report_Form\frm_Customer_Payment_Report.Designer.cs">
+      <DependentUpon>frm_Customer_Payment_Report.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\Crystal_Report_Form\frm_Expense_Datewise_Report.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\Crystal_Report_Form\frm_Expense_Datewise_Report.Designer.cs">
+      <DependentUpon>frm_Expense_Datewise_Report.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\Crystal_Report_Form\frm_Member_Payment_Report.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\Crystal_Report_Form\frm_Member_Payment_Report.Designer.cs">
+      <DependentUpon>frm_Member_Payment_Report.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\Crystal_Report_Form\frm_Milk_Collection_Report.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\Crystal_Report_Form\frm_Milk_Collection_Report.Designer.cs">
+      <DependentUpon>frm_Milk_Collection_Report.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\Crystal_Report_Form\frm_R_Customer_Payment_Report.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\Crystal_Report_Form\frm_R_Customer_Payment_Report.Designer.cs">
+      <DependentUpon>frm_R_Customer_Payment_Report.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Report\Crystal_Report_Form\frm_Stock_Report.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Report\Crystal_Report_Form\frm_Stock_Report.Designer.cs">
+      <DependentUpon>frm_Stock_Report.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Shared_Class.cs" />
+    <Compile Include="Update_Customer_Details.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Update_Customer_Details.Designer.cs">
+      <DependentUpon>Update_Customer_Details.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="frm_Add_Customer_Details.resx">
+      <DependentUpon>frm_Add_Customer_Details.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_Customer_MainForm.resx">
+      <DependentUpon>frm_Customer_MainForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_Customer_Payment.resx">
+      <DependentUpon>frm_Customer_Payment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_Expenses.resx">
+      <DependentUpon>frm_Expenses.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_Regular_Customer_Milk_Sales.resx">
+      <DependentUpon>frm_Regular_Customer_Milk_Sales.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_Milk_Menu_Main_Form.resx">
+      <DependentUpon>frm_Milk_Menu_Main_Form.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_Regular_Customer_Payment.resx">
+      <DependentUpon>frm_Regular_Customer_Payment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_Login.resx">
+      <DependentUpon>frm_Login.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_Main_Form.resx">
+      <DependentUpon>frm_Main_Form.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_Member_Payment.resx">
+      <DependentUpon>frm_Member_Payment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_Milk_Collection.resx">
+      <DependentUpon>frm_Milk_Collection.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_Payment_MainForm.resx">
+      <DependentUpon>frm_Payment_MainForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_Report_MainForm.resx">
+      <DependentUpon>frm_Report_MainForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_Setting_MainForm.resx">
+      <DependentUpon>frm_Setting_MainForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_Set_Fat_Rate_Change.resx">
+      <DependentUpon>frm_Set_Fat_Rate_Change.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_Set_Litter_Rate.resx">
+      <DependentUpon>frm_Set_Litter_Rate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_Splash_Form.resx">
+      <DependentUpon>frm_Splash_Form.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_Update_User_Account.resx">
+      <DependentUpon>frm_Update_User_Account.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_User_MainForm.resx">
+      <DependentUpon>frm_User_MainForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_View_All_Account_List.resx">
+      <DependentUpon>frm_View_All_Account_List.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_View_All_Customer_List.resx">
+      <DependentUpon>frm_View_All_Customer_List.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_View_All_Milk_Collection.resx">
+      <DependentUpon>frm_View_All_Milk_Collection.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_View_All_Stock_List.resx">
+      <DependentUpon>frm_View_All_Stock_List.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_View_Customer_Payment_List.resx">
+      <DependentUpon>frm_View_Customer_Payment_List.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_View_Lists_MainForm.resx">
+      <DependentUpon>frm_View_Lists_MainForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_View_Member_Payment_List.resx">
+      <DependentUpon>frm_View_Member_Payment_List.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_View_Regular_Customer_Payment_List.resx">
+      <DependentUpon>frm_View_Regular_Customer_Payment_List.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_Add_New_Account.resx">
+      <DependentUpon>frm_Add_New_Account.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\Crystal_Report\cr_Customer_Payment_Report.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>cr_Customer_Payment_Report.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\Crystal_Report\Cr_Expense_Datewise.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Cr_Expense_Datewise.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\Crystal_Report\cr_Member_Payment._Report.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>cr_Member_Payment._Report.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\Crystal_Report\cr_Milk_Collection_Report.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>cr_Milk_Collection_Report.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\Crystal_Report\cr_R_Customer_Payment_Report_Datewise.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>cr_R_Customer_Payment_Report_Datewise.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\Crystal_Report\cr_Stock.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>cr_Stock.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\Crystal_Report_Form\frm_Customer_Payment_Report.resx">
+      <DependentUpon>frm_Customer_Payment_Report.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\Crystal_Report_Form\frm_Expense_Datewise_Report.resx">
+      <DependentUpon>frm_Expense_Datewise_Report.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\Crystal_Report_Form\frm_Member_Payment_Report.resx">
+      <DependentUpon>frm_Member_Payment_Report.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\Crystal_Report_Form\frm_Milk_Collection_Report.resx">
+      <DependentUpon>frm_Milk_Collection_Report.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\Crystal_Report_Form\frm_R_Customer_Payment_Report.resx">
+      <DependentUpon>frm_R_Customer_Payment_Report.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Report\Crystal_Report_Form\frm_Stock_Report.resx">
+      <DependentUpon>frm_Stock_Report.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Update_Customer_Details.resx">
+      <DependentUpon>Update_Customer_Details.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="app.config" />
+    <None Include="DataSet\DS_Customer_Payment_Report.xsc">
+      <DependentUpon>DS_Customer_Payment_Report.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet\DS_Customer_Payment_Report.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DS_Customer_Payment_Report.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSet\DS_Customer_Payment_Report.xss">
+      <DependentUpon>DS_Customer_Payment_Report.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet\DS_Expense_Datewise.xsc">
+      <DependentUpon>DS_Expense_Datewise.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet\DS_Expense_Datewise.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DS_Expense_Datewise.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSet\DS_Expense_Datewise.xss">
+      <DependentUpon>DS_Expense_Datewise.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet\DS_Member_Payment_Report.xsc">
+      <DependentUpon>DS_Member_Payment_Report.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet\DS_Member_Payment_Report.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DS_Member_Payment_Report.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSet\DS_Member_Payment_Report.xss">
+      <DependentUpon>DS_Member_Payment_Report.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet\DS_Milk_Collection_Report.xsc">
+      <DependentUpon>DS_Milk_Collection_Report.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet\DS_Milk_Collection_Report.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DS_Milk_Collection_Report.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSet\DS_Milk_Collection_Report.xss">
+      <DependentUpon>DS_Milk_Collection_Report.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet\DS_R_Customer_Payment_Report_Datewise.xsc">
+      <DependentUpon>DS_R_Customer_Payment_Report_Datewise.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet\DS_R_Customer_Payment_Report_Datewise.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DS_R_Customer_Payment_Report_Datewise.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSet\DS_R_Customer_Payment_Report_Datewise.xss">
+      <DependentUpon>DS_R_Customer_Payment_Report_Datewise.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet\DS_Stock.xsc">
+      <DependentUpon>DS_Stock.xsd</DependentUpon>
+    </None>
+    <None Include="DataSet\DS_Stock.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DS_Stock.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="DataSet\DS_Stock.xss">
+      <DependentUpon>DS_Stock.xsd</DependentUpon>
+    </None>
+    <None Include="Milky_Way_Dairy_App_DBDataSet.xsc">
+      <DependentUpon>Milky_Way_Dairy_App_DBDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="Milky_Way_Dairy_App_DBDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Milky_Way_Dairy_App_DBDataSet.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Milky_Way_Dairy_App_DBDataSet.xss">
+      <DependentUpon>Milky_Way_Dairy_App_DBDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="Milky_Way_Dairy_App_DBDataSet1.xsc">
+      <DependentUpon>Milky_Way_Dairy_App_DBDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="Milky_Way_Dairy_App_DBDataSet1.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Milky_Way_Dairy_App_DBDataSet1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Milky_Way_Dairy_App_DBDataSet1.xss">
+      <DependentUpon>Milky_Way_Dairy_App_DBDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="Milky_Way_Dairy_App_DBDataSet2.xsc">
+      <DependentUpon>Milky_Way_Dairy_App_DBDataSet2.xsd</DependentUpon>
+    </None>
+    <None Include="Milky_Way_Dairy_App_DBDataSet2.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Milky_Way_Dairy_App_DBDataSet2.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Milky_Way_Dairy_App_DBDataSet2.xss">
+      <DependentUpon>Milky_Way_Dairy_App_DBDataSet2.xsd</DependentUpon>
+    </None>
+    <None Include="Milky_Way_Dairy_App_DBDataSet3.xsc">
+      <DependentUpon>Milky_Way_Dairy_App_DBDataSet3.xsd</DependentUpon>
+    </None>
+    <None Include="Milky_Way_Dairy_App_DBDataSet3.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Milky_Way_Dairy_App_DBDataSet3.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Milky_Way_Dairy_App_DBDataSet3.xss">
+      <DependentUpon>Milky_Way_Dairy_App_DBDataSet3.xsd</DependentUpon>
+    </None>
+    <None Include="Milky_Way_Dairy_App_DBDataSet4.xsc">
+      <DependentUpon>Milky_Way_Dairy_App_DBDataSet4.xsd</DependentUpon>
+    </None>
+    <None Include="Milky_Way_Dairy_App_DBDataSet4.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Milky_Way_Dairy_App_DBDataSet4.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Milky_Way_Dairy_App_DBDataSet4.xss">
+      <DependentUpon>Milky_Way_Dairy_App_DBDataSet4.xsd</DependentUpon>
+    </None>
+    <None Include="Milky_Way_Dairy_App_DBDataSet5.xsc">
+      <DependentUpon>Milky_Way_Dairy_App_DBDataSet5.xsd</DependentUpon>
+    </None>
+    <None Include="Milky_Way_Dairy_App_DBDataSet5.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Milky_Way_Dairy_App_DBDataSet5.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Milky_Way_Dairy_App_DBDataSet5.xss">
+      <DependentUpon>Milky_Way_Dairy_App_DBDataSet5.xsd</DependentUpon>
+    </None>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\6f1f4ed58cb24907e314a61256e1b431.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\79381.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Milk-Pictures.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Milk-Pictures1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Milk-Pictures2.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Milk-Pictures3.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Milk-Pictures4.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Milk-Pictures5.jpg" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
